@@ -68,7 +68,8 @@ final_answer = FinalAnswerTool()
 model = LiteLLMModel(
 max_tokens=2096,
 temperature=0.5,
-model_id='gemini/gemini-2.0-flash-lite-001',# it is possible that this model may be overloaded
+model_id='ollama/qwen3:4b',# it is possible that this model may be overloaded
+api_base="http://127.0.0.1:11434"
 )
 
 

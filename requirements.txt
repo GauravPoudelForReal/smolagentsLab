@@ -4,3 +4,6 @@ requests
 duckduckgo_search
 pandas
 wikipedia
+smolagents[litellm]
+huggingface-hub
+smolagents[gradio]
